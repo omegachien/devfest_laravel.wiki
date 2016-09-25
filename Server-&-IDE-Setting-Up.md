@@ -46,7 +46,7 @@ Execute `composer install`
 
 - **Show hidden files**
 
-`Click Cloud9 on the top left -> Preference -> User settings -> Tree & Navigate -> Remove . in Hidden File Pattern`
+![show hidden files](http://i.stack.imgur.com/2XnHP.png)
 
 - **Rename .env.sample file**
 
