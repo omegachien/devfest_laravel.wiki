@@ -26,4 +26,5 @@ Due to time constraint, we wouldn't be setting up a server or virtual box to be 
 `Click Cloud9 on the top left -> Preference -> User settings -> Tree & Navigate -> Remove . in Hidden File Pattern`
 
 - **Rename .env.sample file**
+
     Rename .env.sample to .env and type `php artisan key:generate`
