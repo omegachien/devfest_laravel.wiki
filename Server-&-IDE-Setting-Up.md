@@ -1,14 +1,14 @@
 ## Server & IDE setting up ##
 Due to time constraint, we wouldn't be setting up a server or virtual box to be ran on our local machine, instead we will be using an online IDE with Apache / MySQL installed. 
 
-- **Head over to [Cloud9](http://c9.io/) and register an account.**
+1 - **Head over to [Cloud9](http://c9.io/) and register an account.**
 
-![Create new work space](http://i.imgu.com/PP59qbI.png)
+![Create new work space](http://i.imgur.com/PP59qbI.png)
 
 
 ***
 
-- **Upgrade PHP to version 5.6.x**
+2 - **Upgrade PHP to version 5.6.x**
 
     `sudo add-apt-repository ppa:ondrej/php`
 
@@ -27,7 +27,7 @@ Due to time constraint, we wouldn't be setting up a server or virtual box to be 
     `sudo apt-get dist-upgrade`
 
 
-- **Get Laravel framework and code required for the code lab**
+3 - **Get Laravel framework and code required for the code lab**
 
 Execute `git clone https://github.com/omegachien/devfest_laravel.git laravel`
 
@@ -40,14 +40,42 @@ Execute `git clone https://github.com/omegachien/devfest_laravel.git laravel`
     Resolving deltas: 100% (154/154), done.
     Checking connectivity... done.
 
-- **Composer**
+4 - **Composer**
 
 Execute `composer install`
 
-- **Show hidden files**
+5 - **Show hidden files**
 
 ![show hidden files](http://i.stack.imgur.com/2XnHP.png)
 
-- **Rename .env.sample file**
+6 - **Rename .env.sample file**
 
-    Rename .env.sample to .env and type `php artisan key:generate`
+   Rename .env.sample to .env
+    
+7 - **App Key Generation**
+
+Execute `php artisan key:generate`
+
+8 - **Booting up Apache**
+
+You will have to modify the Apache config file in order to point to the correct Laravel folder.
+
+Execute `sudo nano /etc/apache2/sites-enabled/001-cloud9.conf`
+
+Change the highlighted line to as screenshot below, hit `Ctrl+O` and `ENTER` to save it and `Ctrl+x` to exit.
+
+![Edit the line](http://i.imgur.com/enh6OaO.png)
+
+
+After editing the config file, click on `+` and choose `New Run Configuration`.
+
+Click on `...` and select `Apache httpd`, and click `Run`
+
+![Boot up Apache](http://i.imgur.com/mEkuf5B.png)
+
+![Boot up Apache](http://i.imgur.com/jSAd8XL.png)
+
+9 - **We are about to get started**
+
+Click on the link in the terminal after you launched Apache. If you manage to see this place, give yourself a pat on the head, we're done with the environment setup!
+![Laravel landing page](http://i.imgur.com/hOAPaMK.png)
