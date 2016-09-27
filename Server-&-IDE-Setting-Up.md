@@ -77,5 +77,5 @@ Click on `...` and select `Apache httpd`, and click `Run`
 
 9 - **We are about to get started**
 
-Click on the link in the terminal after you launched Apache. If you manage to see this place, give yourself a pat on the head, we're done with the environment setup!
+Click on the link in the terminal after you launched Apache. If you manage to see this page, give yourself a pat on the head, we're done with the environment setup!
 ![Laravel landing page](http://i.imgur.com/hOAPaMK.png)
