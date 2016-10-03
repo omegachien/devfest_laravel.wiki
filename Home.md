@@ -8,3 +8,6 @@ You will learn about Laravel's basic functionalities as below :
 - Form Validation
 - Database migration
 - Eloquent ORM
+
+
+[Imgur](http://i.imgur.com/7ntXI0T.png)
