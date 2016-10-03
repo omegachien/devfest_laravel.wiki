@@ -8,6 +8,8 @@ You will learn about Laravel's basic functionalities as below :
 - Form Validation
 - Database migration
 - Eloquent ORM
+- Database seeder / faker
 
+End of codelab you will build something like this:
 
-[Imgur](http://i.imgur.com/7ntXI0T.png)
+![End of Code Lab](http://i.imgur.com/7ntXI0T.png)
